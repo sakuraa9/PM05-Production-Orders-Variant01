@@ -1,0 +1,3 @@
+GET /api/users (User) → 403
+GET чужого заказа (User) → 403
+GET /api/users (Administrator) → 200

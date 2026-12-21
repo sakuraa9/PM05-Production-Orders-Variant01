@@ -1,0 +1,6 @@
++--------------------+
+| readable_customers |
++--------------------+
+|                  6 |
++--------------------+
+ERROR 1142 (42000) at line 1: INSERT command denied to user 'pp05_reader'@'localhost' for table 'customers'
